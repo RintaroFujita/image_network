@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+transformers
+torch
+umap-learn
+Pillow
+python-multipart
+numpy
+scikit-learn
+ultralytics

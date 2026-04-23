@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# モデルキャッシュ
+*.pt
+*.pth
+~/.cache/huggingface/
+
+# アップロードデータ（画像・特徴量は個人データのため除外）
+backend/uploads/
+backend/features.json
+backend/detections.json
+
+# Node
+node_modules/
+frontend/dist/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
